@@ -20,7 +20,8 @@ Needs a Steam Web API key.
 - Sort by **Trending this week**, **Most popular**, **Top rated**, **Recently updated** or **Newest**. **Title**,
   **Size**, **Tags** and **Status** sort the loaded results.
 - Filters: Workshop categories, **Works on Build 42**, **Hide translations**, **Hide installed**.
-- **Grid** or **List** view.
+- **Grid** or **List** view. In the list, click a column header to sort by it; click again to reverse. Tags show
+  whole badges only; a **+N** badge stands for the rest, and hovering it lists every tag.
 
 ## Item details
 

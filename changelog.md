@@ -5,6 +5,17 @@ nav_order: 6
 
 # Changelog
 
+## 0.5.0
+
+- **Installed**: sort by **Workshop item**, **Size** or **Last updated** by clicking the column header; click it again
+  to reverse. **Server order** returns to the order of the server's config. Items without a size or update date go
+  last. The order stays while you switch to Browse and back, until you leave the Mods page.
+- On phones, the Installed list has a **Sort** control with the same choices.
+- **Browse** list view: the column headers show the sort direction and react on hover like the filter buttons. Tags
+  that do not fit are collapsed into a "+N" badge that names them all.
+- Buttons, phone filter chips and dialogs use one spacing standard.
+- Tested on Pterodactyl 2.0.0-beta.4.
+
 ## 0.4.1
 
 - All settings in one list, in setup order, in **Admin › Extensions › Zomboid Mod Manager › Settings**, with

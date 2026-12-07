@@ -7,7 +7,7 @@ nav_order: 2
 
 ## Requirements
 
-- Pterodactyl Panel 2.0 (tested on 2.0.0-beta.2) with its **queue worker** and **scheduler** (`schedule:run` cron)
+- Pterodactyl Panel 2.0 (tested on 2.0.0-beta.4) with its **queue worker** and **scheduler** (`schedule:run` cron)
   running. Applies run as queued jobs; without a worker they never finish.
 - Wings 1.13 or newer.
 - Project Zomboid **Build 42**. Build 41 servers show a warning and are not supported.

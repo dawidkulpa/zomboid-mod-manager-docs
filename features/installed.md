@@ -27,6 +27,24 @@ count, enabled mods and disk size.
 
 Search by title or mod ID. Filters: **All**, **Enabled**, **Disabled**, **Updates**, **Problems**.
 
+## Sorting
+
+Sort the list by **Workshop item** (A to Z), **Size** or **Last updated**.
+
+- On wide screens, click a column header. The first click on **Workshop item** and **Last updated** sorts ascending
+  (A to Z, oldest first); the first click on **Size** sorts largest first. Click the same header again to reverse
+  the order. The sorted column shows an arrow; other headers show no direction.
+- On phones, the **Sort** control above the list opens a sheet with every order. Choose one and the sheet closes.
+- **Server order** (**Restore server order** while a sort is active) returns to the order of the server's config.
+  It is disabled while the list is already in server order.
+- Items whose size or date is not known yet (shown as "—") always come after the others, whichever direction is
+  chosen. Items that compare equal keep their server order.
+- The filters and the search apply to the sorted list. Changing the sort scrolls the list to the top and announces
+  the new order to screen readers.
+- The sort only changes how the list is shown. It does not change the saved order, the [load order](load-order.md) or
+  the staged changes. It is kept while you switch tabs and is reset when you leave the Mods page or reload it.
+- Sorting needs no manage permission: users who can only view can sort too.
+
 ## Changes are staged
 
 Switching, adding and removing change nothing on the server yet. The bar at the bottom counts the changes:
